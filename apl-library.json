@@ -3,7 +3,7 @@
  "package": "dimod",
  "version": "1.0.0",
  "title": "مكتبة dimod للغة APL",
- "description": "مكتبة dimod للغة APL. كلمات عربية للغة APL تلف حزمة dimod.",
+ "description": "نماذج تربيعية ثنائية للحلّالين بأسماء عربية: تبسيط النماذج وإضافة تقنياته.",
  "entry": "dimod_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
